@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>document.getElementById</title>
+</head>
+<body>
+
+<img id="burger" onmouseover="mouse()" onmouseout="out()" onmouseleave="leave()" onmousedown="down()" onmouseup="up()" src="3D%20B.png" height="100" width="100">
+<script>
+    function mouse()
+    {
+    document.getElementById("burger").src="R4.jpg"
+    }
+
+    function out()
+    {
+    document.getElementById("burger").src="3D%20B.png"
+    }
+
+    function leave()
+    {
+    document.getElementById("burger").src="SAN.jpg"
+    }
+
+    function down()
+    {
+    document.getElementById("burger").src="R4.jpg"
+    }
+    function up()
+    {
+    document.getElementById("burger").src="3D%20B.png"
+    }
+</script>
+</body>
+</html>

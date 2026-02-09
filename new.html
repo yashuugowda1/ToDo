@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ElementTag</title>
+</head>
+<body>
+<script>
+
+    function demo()
+
+    {
+    let data1=document.getElementsByTagName("p")
+    for(let i=0; i<data1.length;i++)
+    {
+    data1[i].style.color="green";
+    }
+
+    data1[0].style.color="blue";
+    alert("WELCOME TO PRASANTH'S WORLD")
+}
+</script>
+
+<p>hello</p>
+<p>prash</p>
+<p>how</p>
+<p>are</p>
+<p>you</p>
+
+<button onclick="demo()">Are You Ready</button>
+</body>
+</html>
